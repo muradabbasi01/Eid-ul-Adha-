@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Eid ul-Adha Mubarak | Muhammad Hammad Abbasi</title>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Poppins',sans-serif;min-height:100vh;background:#0a0a1a;position:relative;overflow-x:hidden;transition:background 0.3s;}
+        body.light-mode{background:#f5f0e8;}
+        body.light-mode .bg-gradient{background:radial-gradient(ellipse at 30% 40%,#e8dcc8,#f5f0e8,#fff8f0);}
+        body.light-mode .glass-card{background:rgba(255,255,255,0.7);backdrop-filter:blur(20px);border-color:rgba(212,175,55,0.4);}
+        body.light-mode .hero-section h1,body.light-mode .eid-greeting{background:linear-gradient(135deg,#b8860b,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent;}
+        body.light-mode .form-group input,body.light-mode .form-group select,body.light-mode .form-group textarea{background:rgba(0,0,0,0.05);color:#1a1a2e;}
+        body.light-mode .stat-card,body.light-mode .fact-card,body.light-mode .recipe-card{background:rgba(0,0,0,0.05);border-color:rgba(212,175,55,0.3);}
+        body.light-mode .message-text,body.light-mode .fact-text{color:#1a1a2e;}
+        body.light-mode .stat-label,body.light-mode .eid-tagline{color:rgba(0,0,0,0.5);}
+        body.light-mode .dhikr-item .dhikr-count{color:#1a1a2e;}
+        .bg-gradient{position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(ellipse at 30% 40%,#1a1a3a,#0a0a1a,#050510);z-index:-2;transition:background 0.3s;}
+        .pattern-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.04"><path fill="none" stroke="%23d4af37" stroke-width="0.8" d="M20 20 L80 20 M20 30 L80 30 M20 40 L80 40 M20 50 L80 50 M20 60 L80 60 M20 70 L80 70 M20 80 L80 80 M30 20 L30 80 M40 20 L40 80 M50 20 L50 80 M60 20 L60 80 M70 20 L70 80"/><circle cx="50" cy="50" r="15" fill="none" stroke="%23d4af37" stroke-width="0.6"/><polygon points="50,20 62,38 58,58 42,58 38,38" fill="none" stroke="%23d4af37" stroke-width="0.6"/><path d="M50 5 L55 20 L70 15 L60 28 L75 35 L60 42 L70 55 L55 50 L50 65 L45 50 L30 55 L40 42 L25 35 L40 28 L30 15 L45 20 Z" fill="none" stroke="%23d4af37" stroke-width="0.5"/></svg>');background-repeat:repeat;background-size:120px;z-index:-1;pointer-events:none;}
+        .orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:0.2;z-index:-1;animation:floatOrb 25s infinite ease-in-out;}
+        .orb-1{width:450px;height:450px;background:#d4af37;top:-150px;left:-150px;}
+        .orb-2{width:500px;height:500px;background:#1a6a3a;bottom:-200px;right:-200px;animation-delay:-8s;}
+        .orb-3{width:350px;height:350px;background:#8B4513;top:50%;left:10%;animation-delay:-15s;}
+        .orb-4{width:250px;height:250px;background:#d4af37;bottom:30%;right:10%;animation-delay:-22s;opacity:0.15;}
+        @keyframes floatOrb{0%,100%{transform:translate(0,0) scale(1);}33%{transform:translate(50px,-50px) scale(1.1);}66%{transform:translate(-40px,40px) scale(0.9);}}
+        .main-wrapper{max-width:800px;margin:0 auto;padding:40px 20px;position:relative;z-index:2;}
+        .glass-card{background:rgba(10,10,30,0.5);backdrop-filter:blur(20px);border-radius:70px;border:1px solid rgba(212,175,55,0.35);box-shadow:0 40px 80px -25px rgba(0,0,0,0.6),inset 0 1px 0 rgba(255,255,255,0.05);overflow:hidden;transition:all 0.3s;}
+        .hero-section{text-align:center;padding:55px 35px 45px;background:linear-gradient(135deg,rgba(212,175,55,0.12),rgba(26,90,58,0.06));border-bottom:1px solid rgba(212,175,55,0.2);}
+        .creator-badge{display:inline-block;background:linear-gradient(135deg,#d4af37,#b8960c);padding:10px 35px;border-radius:60px;font-size:13px;font-weight:700;color:#0a0a1a;letter-spacing:4px;margin-bottom:30px;text-transform:uppercase;box-shadow:0 8px 25px rgba(212,175,55,0.35);}
+        .moon-icon{font-size:90px;display:inline-block;animation:moonPulse 4s ease-in-out infinite;filter:drop-shadow(0 0 30px rgba(212,175,55,0.7));}
+        @keyframes moonPulse{0%,100%{transform:scale(1);text-shadow:0 0 10px gold;}50%{transform:scale(1.08);text-shadow:0 0 45px #d4af37;}}
+        .hero-section h1{font-family:'Playfair Display',serif;font-size:52px;background:linear-gradient(135deg,#d4af37,#f3e5ab,#d4af37,#f3e5ab);-webkit-background-clip:text;background-clip:text;color:transparent;margin:25px 0 12px;font-weight:900;letter-spacing:3px;}
+        .arabic-title{font-family:'Amiri',serif;font-size:36px;color:rgba(212,175,55,0.9);direction:rtl;margin:10px 0;}
+        .eid-tagline{color:rgba(255,255,255,0.5);font-size:14px;letter-spacing:4px;text-transform:uppercase;margin-top:20px;}
+        .dhikr-section{padding:20px 35px 15px;}
+        .dhikr-card{background:rgba(0,0,0,0.3);border-radius:50px;padding:15px 20px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:15px;border:1px solid rgba(212,175,55,0.3);}
+        .dhikr-item{text-align:center;cursor:pointer;transition:all 0.3s;padding:8px 15px;border-radius:40px;background:rgba(212,175,55,0.1);flex:1;min-width:100px;}
+        .dhikr-item:hover{transform:scale(1.05);background:rgba(212,175,55,0.2);}
+        .dhikr-word{font-size:18px;font-weight:700;color:#d4af37;font-family:'Amiri',serif;}
+        .dhikr-count{font-size:24px;font-weight:800;color:white;}
+        .reset-dhikr-btn{background:rgba(212,175,55,0.2);border:1px solid rgba(212,175,55,0.5);color:#d4af37;padding:8px 20px;border-radius:40px;cursor:pointer;font-size:12px;font-weight:600;transition:all 0.3s;margin-top:10px;display:inline-block;}
+        .reset-dhikr-btn:hover{background:rgba(212,175,55,0.4);transform:scale(1.02);}
+        .stats-row{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;padding:20px 35px;}
+        .stat-card{background:rgba(0,0,0,0.3);border-radius:35px;padding:18px;text-align:center;border:1px solid rgba(212,175,55,0.25);}
+        .stat-emoji{font-size:32px;display:block;margin-bottom:8px;}
+        .stat-number{font-size:28px;font-weight:800;color:#d4af37;font-family:'Playfair Display',serif;}
+        .stat-label{font-size:11px;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:1px;margin-top:5px;}
+        .facts-section{padding:15px 35px;position:relative;}
+        .fact-card{background:linear-gradient(135deg,rgba(212,175,55,0.12),rgba(26,90,58,0.08));border-radius:40px;padding:20px 25px;border:1px solid rgba(212,175,55,0.3);min-height:140px;display:flex;flex-direction:column;justify-content:center;cursor:grab;user-select:none;touch-action:pan-y pinch-zoom;}
+        .fact-card:active{cursor:grabbing;}
+        .fact-icon{font-size:28px;position:absolute;top:15px;left:20px;opacity:0.5;}
+        .fact-text{font-size:14px;line-height:1.7;color:rgba(255,255,255,0.85);text-align:center;padding:0 20px;font-style:italic;}
+        .fact-source{font-size:11px;color:#d4af37;text-align:center;margin-top:12px;}
+        .fact-nav{display:flex;justify-content:center;gap:12px;margin-top:15px;}
+        .fact-dot{width:8px;height:8px;background:rgba(212,175,55,0.3);border-radius:50%;cursor:pointer;transition:all 0.3s;}
+        .fact-dot.active{background:#d4af37;width:25px;border-radius:10px;}
+        .swipe-hint{text-align:center;font-size:10px;color:rgba(212,175,55,0.4);margin-top:8px;}
+        .lang-wrapper{padding:10px 35px 0;}
+        .lang-switch{display:flex;gap:18px;justify-content:center;background:rgba(0,0,0,0.4);padding:10px;border-radius:100px;border:1px solid rgba(212,175,55,0.25);}
+        .lang-btn{flex:1;padding:14px 0;border:none;border-radius:60px;background:transparent;color:rgba(255,255,255,0.6);font-weight:600;cursor:pointer;transition:all 0.3s;font-size:15px;}
+        .lang-btn.active{background:linear-gradient(135deg,#d4af37,#b8960c);color:#0a0a1a;box-shadow:0 8px 25px rgba(212,175,55,0.4);}
+        .form-wrapper{padding:20px 35px;}
+        .form-group{margin-bottom:25px;}
+        .form-group label{display:block;color:#d4af37;font-size:13px;font-weight:600;margin-bottom:12px;letter-spacing:2px;text-transform:uppercase;}
+        .form-group input,.form-group select,.form-group textarea{width:100%;padding:16px 25px;background:rgba(255,255,255,0.06);border:1.5px solid rgba(212,175,55,0.25);border-radius:50px;color:white;font-size:16px;font-family:'Poppins',sans-serif;transition:all 0.3s;}
+        .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:#d4af37;background:rgba(255,255,255,0.1);box-shadow:0 0 25px rgba(212,175,55,0.15);}
+        select option{background:#1a1a3a;color:white;}
+        .message-selector{margin-bottom:25px;}
+        .message-selector label{display:block;color:#d4af37;font-size:13px;font-weight:600;margin-bottom:15px;letter-spacing:2px;text-transform:uppercase;}
+        .premium-messages{display:flex;flex-wrap:wrap;gap:12px;max-height:180px;overflow-y:auto;padding:5px;}
+        .premium-messages::-webkit-scrollbar{width:5px;}
+        .premium-messages::-webkit-scrollbar-track{background:rgba(255,255,255,0.05);border-radius:10px;}
+        .premium-messages::-webkit-scrollbar-thumb{background:#d4af37;border-radius:10px;}
+        .msg-chip{background:rgba(212,175,55,0.1);border:1px solid rgba(212,175,55,0.3);padding:10px 22px;border-radius:50px;font-size:13px;cursor:pointer;transition:all 0.3s;color:rgba(255,255,255,0.85);font-weight:500;}
+        .msg-chip:hover{background:rgba(212,175,55,0.25);border-color:#d4af37;transform:translateY(-3px);}
+        .card-wrapper{padding:15px 35px;}
+        .card-preview{background:linear-gradient(135deg,rgba(212,175,55,0.18),rgba(26,90,58,0.2));border-radius:60px;padding:50px 35px;text-align:center;border:1.5px solid rgba(212,175,55,0.4);backdrop-filter:blur(12px);position:relative;overflow:hidden;}
+        .card-preview::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(212,175,55,0.08) 0%,transparent 70%);animation:rotateGlow 30s linear infinite;}
+        @keyframes rotateGlow{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+        .card-preview.theme-morning{background:linear-gradient(135deg,rgba(245,175,25,0.22),rgba(241,39,17,0.18));}
+        .card-preview.theme-night{background:linear-gradient(135deg,rgba(15,32,39,0.55),rgba(32,58,67,0.45));}
+        .card-preview.theme-green{background:linear-gradient(135deg,rgba(17,153,142,0.28),rgba(56,239,125,0.18));}
+        .card-preview.theme-gold{background:linear-gradient(135deg,rgba(184,134,11,0.28),rgba(218,165,32,0.22));}
+        .lanterns{font-size:55px;margin-bottom:25px;animation:swing 3.5s ease-in-out infinite;display:inline-block;}
+        @keyframes swing{0%,100%{transform:rotate(-4deg);}50%{transform:rotate(4deg);}}
+        .eid-greeting{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:#d4af37;text-shadow:0 3px 20px rgba(0,0,0,0.4);letter-spacing:2px;}
+        .arabic-greeting{font-family:'Amiri',serif;font-size:30px;color:rgba(255,255,255,0.9);margin:15px 0;direction:rtl;}
+        .message-text{color:rgba(255,255,255,0.95);line-height:1.8;margin:30px 0;font-size:17px;font-style:italic;}
+        .sender-name{color:#d4af37;font-style:italic;margin-top:25px;font-size:18px;letter-spacing:1.5px;}
+        .animal-icons{font-size:36px;margin-top:25px;opacity:0.7;letter-spacing:10px;}
+        .action-wrapper{padding:25px 35px;}
+        .btn-group{display:flex;gap:12px;flex-wrap:wrap;}
+        .btn{flex:1;padding:12px 10px;border:none;border-radius:60px;font-weight:700;cursor:pointer;transition:all 0.3s;font-size:12px;display:flex;align-items:center;justify-content:center;gap:6px;font-family:'Poppins',sans-serif;}
+        .btn-primary{background:linear-gradient(135deg,#d4af37,#b8960c);color:#0a0a1a;}
+        .btn-whatsapp{background:linear-gradient(135deg,#25D366,#128C7E);color:white;}
+        .btn-download-template{background:linear-gradient(135deg,#4a6741,#2d5a3b);color:white;border:1.5px solid rgba(212,175,55,0.45);}
+        .btn:hover{transform:translateY(-3px);filter:brightness(1.08);}
+        .theme-toggle{position:fixed;bottom:20px;right:20px;background:rgba(212,175,55,0.8);width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:100;backdrop-filter:blur(5px);box-shadow:0 5px 15px rgba(0,0,0,0.2);transition:all 0.3s;}
+        .theme-toggle:hover{transform:scale(1.1);}
+        .theme-toggle span{font-size:24px;}
+        .recipe-wrapper{padding:15px 35px 35px;}
+        .recipe-title{text-align:center;color:#d4af37;font-size:22px;margin-bottom:28px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:700;}
+        .recipe-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+        .recipe-card{background:rgba(255,255,255,0.06);backdrop-filter:blur(8px);border-radius:45px;padding:20px 15px;text-align:center;cursor:pointer;transition:all 0.4s;border:1px solid rgba(212,175,55,0.25);}
+        .recipe-card:hover{transform:translateY(-8px);background:rgba(255,255,255,0.12);border-color:rgba(212,175,55,0.7);}
+        .recipe-image{width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:15px;border:2px solid #d4af37;box-shadow:0 5px 15px rgba(0,0,0,0.3);}
+        .recipe-name{color:#d4af37;font-weight:700;font-size:16px;margin-top:5px;}
+        .footer{padding:30px 35px 40px;text-align:center;border-top:1px solid rgba(212,175,55,0.15);}
+        .signature{color:#d4af37;font-weight:700;font-size:15px;margin-bottom:12px;}
+        .dua{color:rgba(255,255,255,0.45);font-size:12px;font-style:italic;}
+        .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);backdrop-filter:blur(15px);z-index:2000;justify-content:center;align-items:center;padding:20px;}
+        .modal-content{background:linear-gradient(135deg,#12122a,#0a0a1a);max-width:550px;width:100%;max-height:85vh;border-radius:60px;overflow-y:auto;border:1px solid rgba(212,175,55,0.4);animation:modalIn 0.4s cubic-bezier(0.2,0.9,0.4,1.1);}
+        @keyframes modalIn{from{opacity:0;transform:scale(0.95) translateY(20px);}to{opacity:1;transform:scale(1) translateY(0);}}
+        .modal-header{padding:28px 35px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(212,175,55,0.25);}
+        .modal-header h2{color:#d4af37;font-size:26px;font-family:'Playfair Display',serif;}
+        .close-modal{background:rgba(255,255,255,0.08);border:none;width:48px;height:48px;border-radius:50%;font-size:30px;cursor:pointer;color:white;transition:all 0.3s;}
+        .close-modal:hover{background:#d4af37;color:#0a0a1a;transform:scale(1.08);}
+        .modal-body{padding:30px 35px;color:rgba(255,255,255,0.88);line-height:1.75;}
+        .modal-body h3{color:#d4af37;margin:25px 0 15px;font-size:19px;}
+        .modal-body ul,.modal-body ol{margin-left:25px;margin-bottom:20px;}
+        .recipe-meta{background:rgba(212,175,55,0.12);padding:16px;border-radius:35px;margin-bottom:25px;display:flex;justify-content:space-around;}
+        .toast{position:fixed;bottom:45px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#d4af37,#b8960c);color:#0a0a1a;padding:15px 32px;border-radius:60px;display:none;z-index:2001;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 12px 35px rgba(0,0,0,0.35);}
+        @media (max-width:650px){.main-wrapper{padding:20px 15px;}.hero-section h1{font-size:34px;}.eid-greeting{font-size:26px;}.stats-row{grid-template-columns:1fr;gap:12px;padding:15px 20px;}.recipe-grid{gap:14px;}.recipe-image{width:70px;height:70px;}.btn-group{gap:8px;}.btn{font-size:9px;padding:8px 6px;}.lang-wrapper,.form-wrapper,.card-wrapper,.action-wrapper,.recipe-wrapper,.facts-section,.stats-row,.dhikr-section{padding-left:20px;padding-right:20px;}.dhikr-item{min-width:70px;}.dhikr-word{font-size:14px;}.dhikr-count{font-size:18px;}}
+    </style>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="pattern-overlay"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+
+    <div class="main-wrapper">
+        <div class="glass-card">
+            <div class="hero-section">
+                <div class="creator-badge">✨ MUHAMMAD HAMMAD ABBASI ✨</div>
+                <div class="moon-icon">🌙 ⭐ 🕌</div>
+                <h1>Eid ul-Adha Mubarak</h1>
+                <div class="arabic-title">عيد الأضحى مبارك</div>
+                <div class="eid-tagline">✦ Festival of Sacrifice & Blessings ✦</div>
+            </div>
+
+            <!-- Dhikr Counter -->
+            <div class="dhikr-section">
+                <div class="dhikr-card">
+                    <div class="dhikr-item" onclick="incrementDhikr('subhanallah')">
+                        <div class="dhikr-word">سُبْحَانَ اللَّهِ</div>
+                        <div class="dhikr-count" id="subhanallahCount">0</div>
+                        <div style="font-size:10px;color:#d4af37;">Subhanallah</div>
+                    </div>
+                    <div class="dhikr-item" onclick="incrementDhikr('alhamdulillah')">
+                        <div class="dhikr-word">الْحَمْدُ لِلَّهِ</div>
+                        <div class="dhikr-count" id="alhamdulillahCount">0</div>
+                        <div style="font-size:10px;color:#d4af37;">Alhamdulillah</div>
+                    </div>
+                    <div class="dhikr-item" onclick="incrementDhikr('allahuakbar')">
+                        <div class="dhikr-word">اللَّهُ أَكْبَرُ</div>
+                        <div class="dhikr-count" id="allahuakbarCount">0</div>
+                        <div style="font-size:10px;color:#d4af37;">Allahu Akbar</div>
+                    </div>
+                </div>
+                <div style="text-align:center; margin-top:12px;">
+                    <button class="reset-dhikr-btn" onclick="resetDhikr()">🔄 Reset All Counters</button>
+                </div>
+            </div>
+
+            <!-- Qurbani Tracker -->
+            <div class="stats-row">
+                <div class="stat-card"><div class="stat-emoji">🐐</div><div class="stat-number" id="goatCount">2,847,293</div><div class="stat-label">Goats/Sheep Sacrificed</div></div>
+                <div class="stat-card"><div class="stat-emoji">🐫</div><div class="stat-number" id="camelCount">187,456</div><div class="stat-label">Camels/Cows Sacrificed</div></div>
+            </div>
+
+            <!-- Swipeable Hadith -->
+            <div class="facts-section">
+                <div class="fact-card" id="factCard">
+                    <div class="fact-icon" id="factIcon">📖</div>
+                    <div class="fact-text" id="factText">"The best of you are those who feed others and return greetings of peace."</div>
+                    <div class="fact-source" id="factSource">— Prophet Muhammad (PBUH)</div>
+                </div>
+                <div class="fact-nav" id="factNav"></div>
+                <div class="swipe-hint">👆 Swipe left or right to explore more</div>
+            </div>
+
+            <!-- Language Switcher -->
+            <div class="lang-wrapper">
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="english">🇬🇧 English</button>
+                    <button class="lang-btn" data-lang="urdu">🇵🇰 اردو</button>
+                    <button class="lang-btn" data-lang="arabic">🇸🇦 العربية</button>
+                </div>
+            </div>
+
+            <!-- Form Section -->
+            <div class="form-wrapper">
+                <div class="form-group" id="senderNameGroup"><label>📝 Your Name</label><input type="text" id="senderName" placeholder="Enter your name" value="Hammad"></div>
+                <div class="form-group" id="receiverNameGroup"><label>👤 Beloved's Name</label><input type="text" id="receiverName" placeholder="Enter their name" value="Beloved"></div>
+                <div class="form-group"><label>🎨 Select Theme</label><select id="themeSelect"><option value="theme-morning">🌅 Golden Sunrise</option><option value="theme-night">🌙 Starry Night</option><option value="theme-green">🌿 Blessed Green</option><option value="theme-gold">👑 Royal Gold</option></select></div>
+                <div class="message-selector"><label>💎 Choose a Blessed Message</label><div class="premium-messages" id="premiumMessagesContainer"></div></div>
+                <div class="form-group" id="customMsgGroup"><label>✍️ Or Write Your Own</label><textarea id="customMessage" rows="2" placeholder="Write a personalized message..."></textarea></div>
+            </div>
+
+            <!-- Card Preview -->
+            <div class="card-wrapper">
+                <div id="cardToDownload" class="card-preview theme-morning">
+                    <div class="lanterns">🏮 🌙 🏮</div>
+                    <div class="eid-greeting" id="greetingText">Eid ul-Adha Mubarak!</div>
+                    <div class="arabic-greeting" id="arabicGreeting">عيد الأضحى مبارك</div>
+                    <div class="message-text" id="messageDisplay">May Allah accept your sacrifices and bless you with happiness, health, and prosperity.</div>
+                    <div class="sender-name" id="senderDisplay">With love, Hammad</div>
+                    <div class="animal-icons">🐐 🐫 🐑</div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-wrapper">
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="updateCard()">✨ Update Card</button>
+                    <button class="btn btn-whatsapp" onclick="shareToWhatsApp()">💬 Share on WhatsApp</button>
+                    <button class="btn btn-download-template" onclick="downloadTemplate()">📁 Download Template</button>
+                </div>
+            </div>
+
+            <!-- Recipe Section -->
+            <div class="recipe-wrapper">
+                <div class="recipe-title"><span>🍖</span> Qurbani Special Recipes (Mutton & Beef) <span>🍖</span></div>
+                <div class="recipe-grid">
+                    <div class="recipe-card" onclick="openRecipe('biryani')"><img class="recipe-image" src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=200&h=200&fit=crop" alt="Mutton Biryani" loading="lazy"><div class="recipe-name">Mutton Biryani</div></div>
+                    <div class="recipe-card" onclick="openRecipe('seekh')"><img class="recipe-image" src="https://images.unsplash.com/photo-1545247181-516773cae754?w=200&h=200&fit=crop" alt="Beef Seekh Kebabs" loading="lazy"><div class="recipe-name">Beef Seekh Kebabs</div></div>
+                    <div class="recipe-card" onclick="openRecipe('nihari')"><img class="recipe-image" src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?w=200&h=200&fit=crop" alt="Beef Nihari" loading="lazy"><div class="recipe-name">Beef Nihari</div></div>
+                    <div class="recipe-card" onclick="openRecipe('chops')"><img class="recipe-image" src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?w=200&h=200&fit=crop" alt="Mutton Chops" loading="lazy"><div class="recipe-name">Mutton Chops</div></div>
+                    <!-- Mutton Korma - working image from Unsplash (direct) -->
+                    <div class="recipe-card" onclick="openRecipe('korma')"><img class="recipe-image" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Mutton Korma" loading="lazy"><div class="recipe-name">Mutton Korma</div></div>
+                    <div class="recipe-card" onclick="openRecipe('karahi')"><img class="recipe-image" src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=200&h=200&fit=crop" alt="Mutton Karahi" loading="lazy"><div class="recipe-name">Mutton Karahi</div></div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="signature">🌙 Designed with ❤️ by Muhammad Hammad Abbasi 🌙</div>
+                <div class="dua">"Taqabbalallahu minna wa minkum" - May Allah accept from us and you</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="theme-toggle" onclick="toggleTheme()"><span>🌙</span></div>
+
+    <div id="recipeModal" class="modal"><div class="modal-content"><div class="modal-header"><h2 id="modalTitle">🥘 Mutton Biryani</h2><button class="close-modal" onclick="closeModal()">&times;</button></div><div id="modalBody" class="modal-body"></div></div></div>
+    <div id="toast" class="toast">✨ Done!</div>
+
+    <script>
+        // Dhikr Counter
+        let dhikrCounts = {
+            subhanallah: parseInt(localStorage.getItem('subhanallah')) || 0,
+            alhamdulillah: parseInt(localStorage.getItem('alhamdulillah')) || 0,
+            allahuakbar: parseInt(localStorage.getItem('allahuakbar')) || 0
+        };
+        function updateDhikrDisplay() {
+            document.getElementById('subhanallahCount').textContent = dhikrCounts.subhanallah;
+            document.getElementById('alhamdulillahCount').textContent = dhikrCounts.alhamdulillah;
+            document.getElementById('allahuakbarCount').textContent = dhikrCounts.allahuakbar;
+        }
+        function incrementDhikr(name) {
+            dhikrCounts[name]++;
+            localStorage.setItem(name, dhikrCounts[name]);
+            updateDhikrDisplay();
+            showToast(`📿 ${name}: ${dhikrCounts[name]} times`);
+            if (dhikrCounts[name] % 100 === 0) showToast(`🎉 MashaAllah! 100 ${name}! 🎉`);
+        }
+        function resetDhikr() {
+            dhikrCounts = { subhanallah:0, alhamdulillah:0, allahuakbar:0 };
+            localStorage.setItem('subhanallah',0); localStorage.setItem('alhamdulillah',0); localStorage.setItem('allahuakbar',0);
+            updateDhikrDisplay();
+            showToast('🔄 All Dhikr counters reset to zero');
+        }
+        updateDhikrDisplay();
+
+        // Theme Toggle
+        let isDarkMode = true;
+        function toggleTheme() {
+            isDarkMode = !isDarkMode;
+            if(isDarkMode) { document.body.classList.remove('light-mode'); document.querySelector('.theme-toggle span').textContent = '🌙'; }
+            else { document.body.classList.add('light-mode'); document.querySelector('.theme-toggle span').textContent = '☀️'; }
+        }
+
+        // Qurbani Tracker
+        function animateNumber(el,start,end,duration) {
+            let startTime=null;
+            function step(timestamp){
+                if(!startTime) startTime=timestamp;
+                const progress=Math.min((timestamp-startTime)/duration,1);
+                const current=Math.floor(progress*(end-start)+start);
+                el.textContent=current.toLocaleString();
+                if(progress<1) requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+        }
+        let goatCount=2847293, camelCount=187456;
+        function updateCounters(){
+            goatCount+=Math.floor(Math.random()*50)+20;
+            camelCount+=Math.floor(Math.random()*8)+3;
+            const goatEl=document.getElementById('goatCount');
+            const camelEl=document.getElementById('camelCount');
+            animateNumber(goatEl,parseInt(goatEl.textContent.replace(/,/g,'')),goatCount,1000);
+            animateNumber(camelEl,parseInt(camelEl.textContent.replace(/,/g,'')),camelCount,1000);
+        }
+        setInterval(updateCounters,8000);
+
+        // Swipeable Hadith
+        const factsData=[
+            {icon:"📖",text:"The best of you are those who feed others and return greetings of peace.",source:"— Prophet Muhammad (PBUH)"},
+            {icon:"🕋",text:"Eid ul-Adha commemorates Prophet Ibrahim's willingness to sacrifice his son Ismail for Allah.",source:"— Quran & Hadith"},
+            {icon:"🐐",text:"The meat from Qurbani is divided into three parts: 1/3 for family, 1/3 for friends, 1/3 for the poor.",source:"— Islamic Tradition"},
+            {icon:"⭐",text:"The Takbir Tashreeq is recited after every prayer from Fajr on 9th Dhul Hijjah until Asr on 13th Dhul Hijjah.",source:"— Islamic Ruling"},
+            {icon:"🕌",text:"Eid ul-Adha is also known as the 'Festival of Sacrifice' and is celebrated by Muslims worldwide.",source:"— Global Ummah"},
+            {icon:"🌙",text:"The first 10 days of Dhul Hijjah are the most blessed days of the year, better than any other days.",source:"— Prophet Muhammad (PBUH)"},
+            {icon:"🤲",text:"Fasting on the Day of Arafah (9th Dhul Hijjah) expiates sins of the previous and coming year.",source:"— Prophet Muhammad (PBUH)"}
+        ];
+        let currentFactIndex=0, touchStartX=0, touchEndX=0, isSwiping=false;
+        function updateFactDisplay(index){
+            const fact=factsData[index%factsData.length];
+            document.getElementById('factIcon').textContent=fact.icon;
+            document.getElementById('factText').textContent=fact.text;
+            document.getElementById('factSource').textContent=fact.source;
+            document.querySelectorAll('.fact-dot').forEach((dot,i)=>{
+                if(i===index%factsData.length) dot.classList.add('active');
+                else dot.classList.remove('active');
+            });
+        }
+        function nextFact(){ currentFactIndex=(currentFactIndex+1)%factsData.length; updateFactDisplay(currentFactIndex); }
+        function prevFact(){ currentFactIndex=(currentFactIndex-1+factsData.length)%factsData.length; updateFactDisplay(currentFactIndex); }
+        function createFactDots(){
+            const nav=document.getElementById('factNav');
+            nav.innerHTML='';
+            factsData.forEach((_,idx)=>{
+                const dot=document.createElement('div');
+                dot.className='fact-dot';
+                if(idx===0) dot.classList.add('active');
+                dot.onclick=()=>{ currentFactIndex=idx; updateFactDisplay(currentFactIndex); };
+                nav.appendChild(dot);
+            });
+        }
+        const factCard=document.getElementById('factCard');
+        factCard.addEventListener('touchstart',(e)=>{ touchStartX=e.changedTouches[0].screenX; isSwiping=true; factCard.style.transition='none'; },{passive:true});
+        factCard.addEventListener('touchend',(e)=>{
+            if(!isSwiping) return;
+            touchEndX=e.changedTouches[0].screenX;
+            const diff=touchEndX-touchStartX;
+            if(Math.abs(diff)>50) diff>0?prevFact():nextFact();
+            isSwiping=false;
+            factCard.style.transition='';
+        });
+        let mouseStartX=0, isDragging=false;
+        factCard.addEventListener('mousedown',(e)=>{ mouseStartX=e.clientX; isDragging=true; factCard.style.cursor='grabbing'; factCard.style.transition='none'; e.preventDefault(); });
+        window.addEventListener('mouseup',(e)=>{
+            if(!isDragging) return;
+            const diff=e.clientX-mouseStartX;
+            if(Math.abs(diff)>50) diff>0?prevFact():nextFact();
+            isDragging=false;
+            factCard.style.cursor='grab';
+            factCard.style.transition='';
+        });
+        createFactDots();
+        let autoRotate=setInterval(nextFact,10000);
+        function resetAuto(){ clearInterval(autoRotate); autoRotate=setInterval(nextFact,10000); }
+        factCard.addEventListener('touchend',resetAuto);
+        factCard.addEventListener('mouseup',resetAuto);
+        document.querySelectorAll('.fact-dot').forEach(dot=>dot.addEventListener('click',resetAuto));
+
+        // Messages & Recipes
+        const premiumMessages={
+            english:["🌙 May the divine blessings of Eid ul-Adha fill your heart with peace, your home with joy, and your life with prosperity. Taqabbalallahu minna wa minkum!","🕌 As you sacrifice for Allah's pleasure, may He accept your Qurbani, forgive your sins, and grant you Jannah. Eid Mubarak!","🐐 On this blessed day of sacrifice, may your faith be strengthened, your prayers answered, and your family surrounded by love. Eid ul-Adha Mubarak!","✨ Wishing you a Eid filled with the warmth of family, the joy of sharing, and the blessings of Allah's infinite mercy. Eid Mubarak, dear one!","🕋 May the spirit of Ibrahim's sacrifice inspire you to give, to love, and to serve. May Allah shower His choicest blessings upon you. Eid ul-Adha Mubarak!","🌸 Let the aroma of Qurbani meat remind us of Allah's generosity. Let the smiles of loved ones remind us of life's greatest gifts. Blessed Eid to you!","⭐ May every prayer you make, every tear you shed, and every sacrifice you offer be accepted at the highest heavens. Eid Mubarak, dearest!"],
+            urdu:["🌙 عید الاضحیٰ کی برکتیں آپ کے دل کو سکون، گھر کو خوشی اور زندگی کو خوشحالی سے بھر دیں۔ تقبل اللہ منا و منکم!","🕌 جب آپ اللہ کی رضا کے لیے قربانی دیں، تو اللہ آپ کی قربانی قبول فرمائے، آپ کے گناہ معاف کرے اور آپ کو جنت عطا کرے۔ عید مبارک!","🐐 قربانی کے اس مبارک دن پر، آپ کا ایمان مضبوط ہو، آپ کی دعائیں قبول ہوں، اور آپ کا خاندان محبت میں گھرا ہو۔ عید الاضحیٰ مبارک!","✨ آپ کو عید مبارک ہو جو خاندان کی گرمجوشی، بانٹنے کی خوشی، اور اللہ کی لامحدود رحمت سے بھری ہو۔ عید مبارک!","🕋 ابراہیم علیہ السلام کی قربانی کا جذبہ آپ کو دینے، محبت کرنے اور خدمت کرنے کی ترغیب دے۔ اللہ آپ پر اپنی بہترین رحمتیں نازل فرمائے۔ عید الاضحیٰ مبارک!","🌸 قربانی کے گوشت کی خوشبو ہمیں اللہ کی سخاوت یاد دلائے۔ پیاروں کی مسکراہٹیں ہمیں زندگی کے بہترین تحفوں کی یاد دلائیں۔ عید مبارک!","⭐ آپ کی ہر دعا، ہر آنسو، اور ہر قربانی بلند ترین آسمانوں پر قبول ہو۔ عید مبارک، پیارے!"],
+            arabic:["🌙 بارك الله فيكم بعيد الأضحى المبارك، تقبل الله طاعاتكم وأعاده عليكم بالخير واليمن والبركات.","🕌 أسأل الله أن يتقبل تضحياتكم وأن يغفر ذنوبكم ويدخلكم جنات النعيم. عيد مبارك!","🐐 في يوم التضحية المبارك، أسأل الله أن يثبت إيمانكم، ويستجيب دعاءكم، ويحيط أسرتكم بالمحبة. عيد الأضحى مبارك!","✨ كل عام وأنتم بخير، عيدكم مبارك مليء بدفء العائلة وفرحة العطاء ورحمة الله اللامحدودة.","🕋 تقبل الله منا ومنكم صالح الأعمال، وجعل أيامكم فرحاً وسروراً. عيد أضحى مبارك سعيد!","🌸 أسأل الله أن يبارك لكم في أضحيتكم، ويرزقكم من حيث لا تحتسبون. عيد مبارك تقبل الله طاعتكم!"]
+        };
+        const recipes={
+            biryani:{title:"🥘 Mutton Biryani",emoji:"🥘",time:"⏰ Prep: 30 mins | Cook: 1 hour",servings:"👥 Serves 6-8",ingredients:["1 kg mutton with bone","4 cups basmati rice","2 large onions (sliced)","1 cup yogurt","2 tbsp ginger-garlic paste","2 tsp red chili powder, 1 tsp turmeric, 2 tsp garam masala","4 cardamoms, 4 cloves, 1 cinnamon stick","Fresh mint & coriander","Saffron in milk","½ cup ghee, salt to taste"],instructions:["Marinate mutton with yogurt, ginger-garlic, spices for 2-3 hours","Fry sliced onions until golden brown. Set aside half for garnish","In same ghee, add whole spices and sauté","Add marinated mutton, cook until tender (30-40 mins)","Boil rice with whole spices until 70% cooked. Drain","Layer in heavy pot: half rice → all mutton masala → remaining rice","Top with fried onions, mint, coriander, saffron milk","Cover and cook on low heat (dum) for 25-30 mins","Serve hot with raita and salad!"]},
+            seekh:{title:"🍢 Beef Seekh Kebabs",emoji:"🍢",time:"⏰ Prep: 25 mins | Cook: 15 mins",servings:"👥 Serves 4-5",ingredients:["500g beef mince (lean)","1 medium onion (finely chopped)","2-3 green chilies (chopped)","2 tbsp ginger-garlic paste","½ cup fresh coriander and mint (chopped)","2 tsp garam masala, 1 tsp red chili powder","1 tsp cumin powder, 1 tsp coriander powder","1 egg (binding)","4 tbsp breadcrumbs","Salt to taste","Oil for brushing"],instructions:["In a large bowl, mix all ingredients except oil","Knead the mixture well for 7-10 minutes until sticky","Cover and refrigerate for 30-45 minutes","Take portions and shape onto skewers into long sausage shapes","Heat grill or tawa. Brush kebabs with oil","Cook on medium heat for 12-15 mins, turning occasionally until browned","Serve hot with mint chutney and lemon wedges!"]},
+            nihari:{title:"🍲 Beef Nihari",emoji:"🍲",time:"⏰ Prep: 20 mins | Cook: 6-7 hours",servings:"👥 Serves 6-8",ingredients:["1 kg beef shank (with bone)","1 cup oil or ghee","2 large onions (sliced)","2 tbsp ginger-garlic paste","4 tbsp Nihari masala","½ cup wheat flour","Salt to taste","Garnish: ginger juliennes, fresh coriander, green chilies, lemon wedges"],instructions:["Heat oil in a large pot. Fry onions until golden brown","Add beef and ginger-garlic paste. Fry until meat changes color","Add Nihari masala and salt. Fry for 2-3 minutes","Add 10 cups of water. Bring to boil, then simmer on low heat for 5-6 hours","Mix wheat flour with 1 cup water to make smooth slurry. Add to curry while stirring","Simmer for another 30-40 minutes until oil surfaces","Serve hot in bowls, garnish with ginger, coriander, green chilies, lemon","Enjoy with naan or kulcha!"]},
+            chops:{title:"🥩 Mutton Chops",emoji:"🥩",time:"⏰ Prep: 15 mins + Marination | Cook: 20 mins",servings:"👥 Serves 4",ingredients:["8 mutton/lamb chops (with bone)","4 tbsp yogurt","2 tbsp ginger-garlic paste","2 tbsp lemon juice","1 tsp red chili powder, 1 tsp turmeric","2 tsp garam masala, 1 tsp cumin powder","1 tsp black pepper powder","2 tbsp oil","Salt to taste","Fresh mint for garnish"],instructions:["Wash and pat dry the chops. Make shallow cuts on both sides","In a bowl, mix yogurt, ginger-garlic paste, lemon juice, all spices, oil, and salt","Marinate chops thoroughly. Cover and refrigerate for 4-6 hours","Preheat grill or air fryer to 200°C (400°F)","Grill chops for 7-8 minutes per side, brushing with leftover marinade","Garnish with fresh mint and serve hot with salad and mint chutney!"]},
+            korma:{title:"🍲 Mutton Korma",emoji:"🍲",time:"⏰ Prep: 20 mins | Cook: 1.5 hours",servings:"👥 Serves 6-7",ingredients:["1 kg mutton with bone","1 cup yogurt (whisked)","2 large onions (fried golden and paste made)","2 tbsp ginger-garlic paste","1 tsp red chili powder, 1 tsp turmeric","2 tsp garam masala powder","1 tsp cardamom powder","1 tsp cumin powder","½ cup oil or ghee","Salt to taste","2 tbsp fried onions for garnish","Saffron strands (optional)"],instructions:["Marinate mutton in yogurt, ginger-garlic paste, red chili powder, turmeric, salt for 2-3 hours","Heat oil/ghee in a heavy pot","Add the fried onion paste and sauté for 1 minute","Add marinated mutton and cook on high heat for 5-7 minutes","Add 2 cups warm water, cover and cook on low heat for 1 to 1.5 hours","Once mutton is tender, add garam masala, cardamom powder, cumin powder","Simmer for 10-15 minutes until gravy thickens","Garnish with fried onions and saffron (if using)","Serve hot with naan, roti, or rice!"]},
+            karahi:{title:"🍲 Mutton Karahi",emoji:"🍲",time:"⏰ Prep: 15 mins | Cook: 45 mins",servings:"👥 Serves 5-6",ingredients:["1 kg mutton (on bone)","4 large tomatoes (pureed)","2-3 green chilies (slit)","1 tbsp ginger-garlic paste","1 tsp red chili powder, 1 tsp coriander powder","1 tsp cumin seeds","1 tsp black pepper (crushed)","Fresh coriander leaves","½ cup oil or ghee","Salt to taste"],instructions:["Heat oil/ghee in a karahi or wok","Add mutton and fry on high heat until browned (8-10 mins)","Add ginger-garlic paste and fry for 1 minute","Add tomato puree, red chili powder, coriander powder, cumin seeds, salt","Cook until tomatoes are well incorporated and oil separates","Add 1 cup warm water, cover and cook on medium-low heat for 30-35 mins","Once mutton is tender, cook on high heat to dry excess water","Add green chilies, crushed black pepper, and fresh coriander","Serve hot with naan or roti!"]}
+        };
+        const translations={
+            english:{senderLabel:"📝 Your Name",receiverLabel:"👤 Beloved's Name",messageLabel:"✍️ Or Write Your Own",greeting:"Eid ul-Adha Mubarak!",arabicGreeting:"عيد الأضحى مبارك",senderPrefix:"With love"},
+            urdu:{senderLabel:"📝 آپ کا نام",receiverLabel:"👤 پیارے کا نام",messageLabel:"✍️ یا اپنا پیغام لکھیں",greeting:"عید الاضحیٰ مبارک!",arabicGreeting:"عيد الأضحى مبارك",senderPrefix:"محبت سے"},
+            arabic:{senderLabel:"📝 اسمك",receiverLabel:"👤 اسم الحبيب",messageLabel:"✍️ أو اكتب رسالتك",greeting:"عيد الأضحى مبارك!",arabicGreeting:"عيد الأضحى مبارك",senderPrefix:"مع الحب"}
+        };
+        let currentLang='english';
+        function populateMessages(){
+            const container=document.getElementById('premiumMessagesContainer');
+            container.innerHTML='';
+            premiumMessages[currentLang].forEach((msg)=>{
+                const chip=document.createElement('div');
+                chip.className='msg-chip';
+                chip.textContent=msg.length>65?msg.substring(0,65)+'...':msg;
+                chip.title=msg;
+                chip.onclick=()=>{ document.getElementById('customMessage').value=msg; updateCard(); showToast('✨ Blessed message selected!'); };
+                container.appendChild(chip);
+            });
+        }
+        function updateLanguage(){
+            const t=translations[currentLang];
+            document.querySelector('#senderNameGroup label').textContent=t.senderLabel;
+            document.querySelector('#receiverNameGroup label').textContent=t.receiverLabel;
+            document.querySelector('#customMsgGroup label').textContent=t.messageLabel;
+            document.getElementById('greetingText').textContent=t.greeting;
+            document.getElementById('arabicGreeting').textContent=t.arabicGreeting;
+            populateMessages();
+            updateCard();
+        }
+        document.querySelectorAll('.lang-btn').forEach(btn=>{
+            btn.addEventListener('click',()=>{
+                document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+                btn.classList.add('active');
+                currentLang=btn.dataset.lang;
+                updateLanguage();
+            });
+        });
+        function updateCard(){
+            const sender=document.getElementById('senderName').value.trim()||"Hammad";
+            const receiver=document.getElementById('receiverName').value.trim();
+            const customMsg=document.getElementById('customMessage').value.trim();
+            const theme=document.getElementById('themeSelect').value;
+            const t=translations[currentLang];
+            let message=customMsg||premiumMessages[currentLang][Math.floor(Math.random()*premiumMessages[currentLang].length)];
+            if(receiver && !customMsg) message=`✨ ${receiver}, ✨\n\n${message}`;
+            else if(receiver && customMsg && !customMsg.includes(receiver)) message=`${receiver},\n\n${customMsg}`;
+            document.getElementById('messageDisplay').innerHTML=message.replace(/\n/g,'<br>');
+            document.getElementById('senderDisplay').innerHTML=`${t.senderPrefix}, ${sender}`;
+            document.getElementById('cardToDownload').className='card-preview '+theme;
+            showToast('✨ Card updated! You can now share it.');
+        }
+        function shareToWhatsApp(){
+            const sender=document.getElementById('senderName').value.trim()||"Hammad";
+            const receiver=document.getElementById('receiverName').value.trim();
+            const msg=document.getElementById('messageDisplay').innerText;
+            const t=translations[currentLang];
+            let text=`🕌 ${t.greeting} 🐫\n\n${receiver?receiver+',\n':''}${msg}\n\n${t.senderPrefix}, ${sender}\n\n🌙 Taqabbalallahu minna wa minkum 🌙\n✨ Muhammad Hammad Abbasi ✨`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`,'_blank');
+            showToast('💬 Opening WhatsApp - Share your Eid card!');
+        }
+        
+        // Simple HTML file download
+        function downloadTemplate() {
+            showToast('📁 Preparing template download...');
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const link = document.createElement('a');
+            const url = URL.createObjectURL(blob);
+            link.href = url;
+            link.download = 'Eid-Ul-Adha-Website-Muhammad-Hammad-Abbasi.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+            showToast('✅ Template downloaded! Share the HTML file with friends!');
+        }
+        
+        function openRecipe(id){
+            const r=recipes[id];
+            document.getElementById('modalTitle').innerHTML=`${r.emoji} ${r.title}`;
+            document.getElementById('modalBody').innerHTML=`
+                <div class="recipe-meta"><span>${r.time}</span><span>${r.servings}</span></div>
+                <h3>🛒 Ingredients:</h3><ul>${r.ingredients.map(i=>`<li>${i}</li>`).join('')}</ul>
+                <h3>👨‍🍳 Instructions:</h3><ol>${r.instructions.map(i=>`<li>${i}</li>`).join('')}</ol>
+                <div style="background:rgba(212,175,55,0.12);padding:18px;border-radius:35px;text-align:center;margin-top:20px;">🌙 Eid Mubarak! Enjoy your blessed Qurbani feast! 🍖</div>
+            `;
+            document.getElementById('recipeModal').style.display='flex';
+        }
+        function closeModal(){ document.getElementById('recipeModal').style.display='none'; }
+        window.onclick=(e)=>{ if(e.target===document.getElementById('recipeModal')) closeModal(); };
+        function showToast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block'; setTimeout(()=>t.style.display='none',2000); }
+        window.addEventListener('load',()=>{ populateMessages(); updateCard(); updateFactDisplay(0); });
+    </script>
+</body>
+</html>
